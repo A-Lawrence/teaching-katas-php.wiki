@@ -1,0 +1,4 @@
+[![Build Status](https://travis-ci.org/A-Lawrence/teaching-concepts-katas-gray-codes.svg?branch=master)](https://travis-ci.org/A-Lawrence/teaching-concepts-katas-gray-codes)  [![Code Climate](https://codeclimate.com/github/A-Lawrence/teaching-concepts-katas-gray-codes/badges/gpa.svg)](https://codeclimate.com/github/A-Lawrence/teaching-concepts-katas-gray-codes)  [![Issue Count](https://codeclimate.com/github/A-Lawrence/teaching-concepts-katas-gray-codes/badges/issue_count.svg)](https://codeclimate.com/github/A-Lawrence/teaching-concepts-katas-gray-codes)  [![StyleCI](https://styleci.io/repos/89280230/shield?branch=master)](https://styleci.io/repos/89280230)
+
+
+This is a simple PHP implementation of Gray Codes, which can be used as a solution to Towers of Hanoi.
