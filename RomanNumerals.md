@@ -1,5 +1,3 @@
-[![Build Status](https://travis-ci.org/A-Lawrence/teaching-concepts-katas-roman-numerals.svg?branch=master)](https://travis-ci.org/A-Lawrence/teaching-concepts-katas-roman-numerals)  [![Code Climate](https://codeclimate.com/github/A-Lawrence/teaching-concepts-katas-roman-numerals/badges/gpa.svg)](https://codeclimate.com/github/A-Lawrence/teaching-concepts-katas-roman-numerals)  [![Issue Count](https://codeclimate.com/github/A-Lawrence/teaching-concepts-katas-roman-numerals/badges/issue_count.svg)](https://codeclimate.com/github/A-Lawrence/teaching-concepts-katas-roman-numerals)  [![StyleCI](https://styleci.io/repos/88102888/shield?branch=master)](https://styleci.io/repos/88102888)
-
 # Programming Concepts (Kata: Roman Numerals)
 
 ## Definition of Kata

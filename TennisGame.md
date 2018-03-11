@@ -1,5 +1,3 @@
-[![Build Status](https://travis-ci.org/A-Lawrence/teaching-concepts-katas-tennis-game.svg?branch=master)](https://travis-ci.org/A-Lawrence/teaching-concepts-katas-tennis-game)  [![Code Climate](https://codeclimate.com/github/A-Lawrence/teaching-concepts-katas-tennis-game/badges/gpa.svg)](https://codeclimate.com/github/A-Lawrence/teaching-concepts-katas-tennis-game)  [![Issue Count](https://codeclimate.com/github/A-Lawrence/teaching-concepts-katas-tennis-game/badges/issue_count.svg)](https://codeclimate.com/github/A-Lawrence/teaching-concepts-katas-tennis-game)  [![StyleCI](https://styleci.io/repos/88987871/shield?branch=master)](https://styleci.io/repos/88987871)
-
 # Programming Concepts (Kata: Tennis Game)
 
 ## Definition of Kata

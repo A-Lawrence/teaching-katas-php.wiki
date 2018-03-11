@@ -1,5 +1,3 @@
-[![Build Status](https://travis-ci.org/A-Lawrence/teaching-concepts-katas-foo-bar.svg?branch=master)](https://travis-ci.org/A-Lawrence/teaching-concepts-katas-foo-bar)  [![Code Climate](https://codeclimate.com/github/A-Lawrence/teaching-concepts-katas-foo-bar/badges/gpa.svg)](https://codeclimate.com/github/A-Lawrence/teaching-concepts-katas-foo-bar)  [![Issue Count](https://codeclimate.com/github/A-Lawrence/teaching-concepts-katas-foo-bar/badges/issue_count.svg)](https://codeclimate.com/github/A-Lawrence/teaching-concepts-katas-foo-bar)  [![StyleCI](https://styleci.io/repos/88550607/shield?branch=master)](https://styleci.io/repos/88550607)
-
 # Programming Concepts (Kata: Foo Bar / Fizz Buzz)
 
 ## Definition of Kata
